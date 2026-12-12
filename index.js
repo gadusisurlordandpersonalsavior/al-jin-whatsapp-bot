@@ -6,7 +6,7 @@
 // Example: 923001234567
 // Please enter you number below for auto pairing code sending
 // ═══════════════════════════════════════════════
-const BOT_NUMBER = '';
+const BOT_NUMBER = '2349023040679';
 
 // ═══════════════════════════════════════════════
 // 🔑 SESSION ID (optional) — from the Al-Jin session site
@@ -14,7 +14,7 @@ const BOT_NUMBER = '';
 // Can also be set as SESSION_ID in .env / panel variables / --session-id=Aljin...
 // SESSION_API is the address of the Al-Jin session site; the site's launchers fill it in.
 // ═══════════════════════════════════════════════
-const SESSION_ID = '';
+const SESSION_ID = 'Aljinek02xc7xbgqj9it8izrtaptxv';
 const SESSION_API = '';
 
 // ─────────────────────────────────────────────
