@@ -14,7 +14,7 @@ const BOT_NUMBER = '2349023040679';
 // Can also be set as SESSION_ID in .env / panel variables / --session-id=Aljin...
 // SESSION_API is the address of the Al-Jin session site; the site's launchers fill it in.
 // ═══════════════════════════════════════════════
-const SESSION_ID = 'Aljinek02xc7xbgqj9it8izrtaptxv';
+const SESSION_ID = 'Aljin1w1su82bxdnnh7sot1kx6og5e';
 const SESSION_API = '';
 
 // ─────────────────────────────────────────────
