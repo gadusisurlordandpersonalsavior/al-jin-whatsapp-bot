@@ -1,12 +1,3 @@
-// If your index.js uses require(...)
-import http from 'http';
-const port = Number(process.env.PORT) || 10000;
-http.createServer((req, res) => {
-  res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end('Bot is running');
-}).listen(port, '0.0.0.0', () => {
-  console.log(`Health check server listening on port ${port}`);
-});
 #!/usr/bin/env node
 
 // ═══════════════════════════════════════════════
