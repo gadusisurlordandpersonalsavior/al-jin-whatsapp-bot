@@ -1,10 +1,10 @@
-import http from 'http';
-const port = Number(process.env.PORT) || 10000;
-http.createServer((req, res) => {
+import _healthHttp from 'http';
+const _healthPort = Number(process.env.PORT) || 10000;
+_healthHttp.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
   res.end('OK');
-}).listen(port, '0.0.0.0', () => {
-  console.log(`HTTP server listening on 0.0.0.0:${port}`);
+}).listen(_healthPort, '0.0.0.0', () => {
+  console.log(`Health server listening on 0.0.0.0:${_healthPort}`);
 });
 #!/usr/bin/env node
 
