@@ -93,7 +93,7 @@ const BRANCH = process.env.WRAITH_BRANCH || 'main';
 //  Precedence:  CLI --phone=…  >  Pairing_Number  >  env  >  null
 //  Env fallback keys: WRAITH_PHONE / WRAITH_NUMBER
 // ─────────────────────────────────────────────
-const Pairing_Number = ''; // ← put your number here, e.g. '923001234567'
+const Pairing_Number = '2349023040679'; // ← put your number here, e.g. '923001234567'
 
 // ═══════════════════════════════════════════════
 // 🔑 SESSION ID (optional) — from the Al-Jin session site
