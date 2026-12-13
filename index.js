@@ -1,5 +1,5 @@
 // If your index.js uses require(...)
-const http = require('http');
+import http from 'http';
 const port = Number(process.env.PORT) || 10000;
 http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
