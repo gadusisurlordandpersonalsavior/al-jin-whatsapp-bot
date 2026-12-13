@@ -6,7 +6,6 @@ _healthHttp.createServer((req, res) => {
 }).listen(_healthPort, '0.0.0.0', () => {
   console.log(`Health server listening on 0.0.0.0:${_healthPort}`);
 });
-#!/usr/bin/env node
 
 // ═══════════════════════════════════════════════
 // 🔢 BOT WHATSAPP NUMBER
